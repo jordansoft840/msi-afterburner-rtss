@@ -62,3 +62,4 @@ Set an OSD hotkey on day one and keep the overlay to three or four sensors. Most
 MSI Afterburner and RivaTuner Statistics Server are tools from their respective developers. UI layouts, sensor names, and feature availability shift between releases, so check the vendor pages before relying on any specific menu path.
 
 <!-- m:cae618fc37 -->
+
